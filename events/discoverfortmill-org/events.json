@@ -1,5 +1,13 @@
 [
   {
+    "receivedAt": "2026-11-29T06:33:38.714Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": []
+    }
+  },
+  {
     "receivedAt": "2026-11-20T06:31:35.092Z",
     "type": "plugin_update",
     "data": {
@@ -464,16 +472,6 @@
       "event": "plugin_update",
       "plugins": [
         "google-site-kit/google-site-kit.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-09-09T16:43:18.931Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "seo-by-rank-math/rank-math.php"
       ]
     }
   }
