@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-11-30T13:40:11.959Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "all-in-one-wp-migration/all-in-one-wp-migration.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-11-30T13:40:08.608Z",
     "type": "plugin_update",
     "data": {
@@ -443,14 +453,6 @@
       "plugins": [
         "admin-site-enhancements/admin-site-enhancements.php"
       ]
-    }
-  },
-  {
-    "receivedAt": "2026-10-12T13:07:15.831Z",
-    "type": "user_login",
-    "data": {
-      "event": "user_login",
-      "user": "dylan"
     }
   }
 ]
