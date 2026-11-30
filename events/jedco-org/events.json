@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-11-30T13:40:17.628Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "query-monitor/query-monitor.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-11-30T13:40:11.959Z",
     "type": "plugin_update",
     "data": {
@@ -442,16 +452,6 @@
       "event": "plugin_update",
       "plugins": [
         "pie-calendar/plugin.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-10-12T13:07:24.949Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "admin-site-enhancements/admin-site-enhancements.php"
       ]
     }
   }
