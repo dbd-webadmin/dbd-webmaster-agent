@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-11-30T13:50:24.285Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "seo-by-rank-math/rank-math.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-11-30T13:50:20.682Z",
     "type": "plugin_update",
     "data": {
@@ -479,14 +489,6 @@
       "plugins": [
         "cryout-serious-slider/cryout-serious-slider.php"
       ]
-    }
-  },
-  {
-    "receivedAt": "2026-08-12T15:49:33.397Z",
-    "type": "core_update",
-    "data": {
-      "event": "core_update",
-      "version": "7.0.4"
     }
   }
 ]
