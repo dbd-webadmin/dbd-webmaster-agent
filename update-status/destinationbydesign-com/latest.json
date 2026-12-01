@@ -1,24 +1,19 @@
 {
   "slug": "destinationbydesign-com",
   "url": "https://destinationbydesign.com",
-  "checkedAt": "2026-11-30T09:31:43.191Z",
+  "checkedAt": "2026-12-01T09:34:26.556Z",
   "currentWpVersion": "7.1.5",
   "wordpressUpdate": null,
   "pluginUpdates": [
     {
-      "name": "all-in-one-wp-migration",
-      "version": "7.113",
-      "update_version": "7.114"
+      "name": "microsoft-clarity",
+      "version": "0.10.38",
+      "update_version": "0.10.39"
     },
     {
-      "name": "all-in-one-wp-migration-unlimited-extension",
-      "version": "2.89",
-      "update_version": "2.90"
-    },
-    {
-      "name": "leadin",
-      "version": "11.3.84",
-      "update_version": "11.3.85"
+      "name": "google-site-kit",
+      "version": "1.192.0",
+      "update_version": "1.193.0"
     }
   ],
   "phpVersion": "8.4.28"
