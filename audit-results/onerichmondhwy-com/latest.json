@@ -1,20 +1,14 @@
 {
   "url": "https://onerichmondhwy.com/",
   "name": "One Richmond Hwy",
-  "auditedAt": "2026-11-24T08:26:38.692Z",
-  "durationMs": 42978,
-  "pagesChecked": 30,
-  "crawlBlocked": false,
-  "brokenLinks": [
-    {
-      "url": "https://onerichmondhwy.com/xmlrpc.php",
-      "status": 405,
-      "ok": false
-    }
-  ],
-  "brokenImages": [],
+  "auditedAt": "2026-12-02T08:34:01.952Z",
+  "durationMs": 34594,
+  "pagesChecked": 1,
+  "crawlBlocked": true,
+  "brokenLinks": null,
+  "brokenImages": null,
   "pageSpeed": {
-    "mobile": 49,
-    "desktop": 82
+    "mobile": 45,
+    "desktop": null
   }
 }

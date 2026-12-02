@@ -1,71 +1,14 @@
 {
   "url": "https://jedco.org/",
   "name": "JEDCO",
-  "auditedAt": "2026-11-24T08:25:55.714Z",
-  "durationMs": 40959,
+  "auditedAt": "2026-12-02T08:33:27.357Z",
+  "durationMs": 49000,
   "pagesChecked": 30,
   "crawlBlocked": false,
-  "brokenLinks": [
-    {
-      "url": "https://jedco.org/health-innovation/",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://jedco.org/events/$store.calendarEngine.eventUrl",
-      "status": 404,
-      "ok": false
-    },
-    {
-      "url": "https://jedco.org/wp-json/wp/v2/pages/17918",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://jedco.org/wp-json/wp/v2/pages/6242",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://jedco.org/wp-json/wp/v2/pages/17920",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://jedco.org/properties/3001-us-highway-90/",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://jedco.org/properties/avondale-global-gateway/",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://jedco.org/properties/churchill-farms-fairfield-development/",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://jedco.org/properties/cornerstone-energy-park/",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://jedco.org/featured-properties/",
-      "status": 500,
-      "ok": false
-    }
-  ],
-  "brokenImages": [
-    {
-      "url": "https://jedco.org/wp-content/uploads/2025/10/brand-bottom.svg",
-      "status": 404,
-      "ok": false
-    }
-  ],
+  "brokenLinks": [],
+  "brokenImages": [],
   "pageSpeed": {
-    "mobile": 70,
-    "desktop": 88
+    "mobile": 57,
+    "desktop": null
   }
 }
