@@ -5,11 +5,19 @@
     "lastSeen": "2026-12-01T14:19:07.230Z"
   },
   "loginSuccess": {
-    "count": 138,
-    "lastSeen": "2026-12-02T15:52:03.799Z",
+    "count": 139,
+    "lastSeen": "2026-12-02T18:27:51.818Z",
     "lastUser": "KGoller"
   },
   "recentEvents": [
+    {
+      "type": "login_success",
+      "time": "2026-12-02T18:27:51.818Z",
+      "data": {
+        "event": "login_success",
+        "user": "KGoller"
+      }
+    },
     {
       "type": "login_success",
       "time": "2026-12-02T15:52:03.799Z",
@@ -175,19 +183,7 @@
         "event": "login_success",
         "user": "dconnell"
       }
-    },
-    {
-      "type": "user_registered",
-      "time": "2026-11-11T18:52:09.910Z",
-      "data": {
-        "event": "user_registered",
-        "user": "dconnell",
-        "email": "dylan@dbdplanning.com",
-        "roles": [
-          "administrator"
-        ]
-      }
     }
   ],
-  "lastCommitAt": "2026-12-02T15:52:03.799Z"
+  "lastCommitAt": "2026-12-02T18:27:51.818Z"
 }
