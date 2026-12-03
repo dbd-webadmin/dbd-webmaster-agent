@@ -5,11 +5,19 @@
     "lastSeen": "2026-12-02T11:07:57.143Z"
   },
   "loginSuccess": {
-    "count": 48,
-    "lastSeen": "2026-11-30T13:39:00.241Z",
-    "lastUser": "admin@dbdplanning.com"
+    "count": 49,
+    "lastSeen": "2026-12-03T14:56:33.099Z",
+    "lastUser": "dylan"
   },
   "recentEvents": [
+    {
+      "type": "login_success",
+      "time": "2026-12-03T14:56:33.099Z",
+      "data": {
+        "event": "login_success",
+        "user": "dylan"
+      }
+    },
     {
       "type": "login_success",
       "time": "2026-11-30T13:39:00.241Z",
@@ -161,19 +169,7 @@
         "event": "login_success",
         "user": "evan"
       }
-    },
-    {
-      "type": "user_registered",
-      "time": "2026-09-17T19:09:57.468Z",
-      "data": {
-        "event": "user_registered",
-        "user": "evan",
-        "email": "evan.kaufman@sfdc.org",
-        "roles": [
-          "administrator"
-        ]
-      }
     }
   ],
-  "lastCommitAt": "2026-12-02T11:07:57.143Z"
+  "lastCommitAt": "2026-12-03T14:56:33.099Z"
 }
