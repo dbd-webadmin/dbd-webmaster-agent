@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-03T14:56:56.692Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "google-site-kit/google-site-kit.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-03T14:56:52.509Z",
     "type": "plugin_update",
     "data": {
@@ -482,16 +492,6 @@
       "event": "plugin_update",
       "plugins": [
         "simple-history/index.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-09-23T13:43:37.334Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "hostinger/hostinger.php"
       ]
     }
   }
