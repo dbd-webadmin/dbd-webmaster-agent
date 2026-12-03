@@ -1,9 +1,15 @@
 {
   "slug": "destinationbydesign-com",
   "url": "https://destinationbydesign.com",
-  "checkedAt": "2026-12-02T09:34:25.253Z",
+  "checkedAt": "2026-12-03T09:35:10.213Z",
   "currentWpVersion": "7.1.5",
   "wordpressUpdate": null,
-  "pluginUpdates": [],
+  "pluginUpdates": [
+    {
+      "name": "microsoft-clarity",
+      "version": "0.10.39",
+      "update_version": "0.10.40"
+    }
+  ],
   "phpVersion": "8.4.28"
 }
