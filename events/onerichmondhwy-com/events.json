@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-03T14:56:52.509Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "simple-history/index.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-03T14:56:48.819Z",
     "type": "plugin_update",
     "data": {
@@ -482,16 +492,6 @@
       "event": "plugin_update",
       "plugins": [
         "hostinger/hostinger.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-09-22T14:34:42.855Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "seo-by-rank-math/rank-math.php"
       ]
     }
   }
