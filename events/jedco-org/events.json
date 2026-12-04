@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-04T05:59:20.267Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": {
+        "fluentform/fluentform.php": "fluentform/fluentform.php"
+      }
+    }
+  },
+  {
     "receivedAt": "2026-12-01T17:25:38.006Z",
     "type": "user_login",
     "data": {
@@ -443,14 +453,6 @@
       "plugins": [
         "filebird/filebird.php"
       ]
-    }
-  },
-  {
-    "receivedAt": "2026-10-17T11:42:11.628Z",
-    "type": "user_login",
-    "data": {
-      "event": "user_login",
-      "user": "scott"
     }
   }
 ]
