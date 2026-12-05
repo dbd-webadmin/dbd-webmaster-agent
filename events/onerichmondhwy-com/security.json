@@ -11,6 +11,18 @@
   },
   "recentEvents": [
     {
+      "type": "user_registered",
+      "time": "2026-12-05T06:32:31.280Z",
+      "data": {
+        "event": "user_registered",
+        "user": "dylan",
+        "email": "dylan@dbdplanning.com",
+        "roles": [
+          "administrator"
+        ]
+      }
+    },
+    {
       "type": "user_role_changed",
       "time": "2026-12-05T06:32:29.944Z",
       "data": {
@@ -169,15 +181,7 @@
         "event": "login_success",
         "user": "evan"
       }
-    },
-    {
-      "type": "login_success",
-      "time": "2026-10-05T16:57:36.272Z",
-      "data": {
-        "event": "login_success",
-        "user": "evan"
-      }
     }
   ],
-  "lastCommitAt": "2026-12-05T06:32:29.944Z"
+  "lastCommitAt": "2026-12-05T06:32:31.280Z"
 }
