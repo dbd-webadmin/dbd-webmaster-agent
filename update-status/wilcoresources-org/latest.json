@@ -1,7 +1,7 @@
 {
   "slug": "wilcoresources-org",
   "url": "https://wilcoresources.org/",
-  "checkedAt": "2026-12-04T09:31:17.890Z",
+  "checkedAt": "2026-12-05T09:28:58.807Z",
   "currentWpVersion": "7.1.5",
   "wordpressUpdate": null,
   "pluginUpdates": [
@@ -9,6 +9,11 @@
       "name": "google-site-kit",
       "version": "1.192.0",
       "update_version": "1.193.0"
+    },
+    {
+      "name": "wpai-acf-add-on",
+      "version": "4.0.2",
+      "update_version": "4.0.3"
     }
   ],
   "phpVersion": null
