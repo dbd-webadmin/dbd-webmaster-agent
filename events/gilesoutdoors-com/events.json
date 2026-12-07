@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-07T13:50:48.880Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "google-site-kit/google-site-kit.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-07T13:50:44.624Z",
     "type": "plugin_update",
     "data": {
@@ -483,14 +493,6 @@
       "plugins": {
         "seo-by-rank-math/rank-math.php": "seo-by-rank-math/rank-math.php"
       }
-    }
-  },
-  {
-    "receivedAt": "2026-08-24T16:25:09.167Z",
-    "type": "core_update",
-    "data": {
-      "event": "core_update",
-      "version": "7.1"
     }
   }
 ]
