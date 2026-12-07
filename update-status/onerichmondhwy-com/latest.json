@@ -1,9 +1,20 @@
 {
   "slug": "onerichmondhwy-com",
   "url": "https://onerichmondhwy.com/",
-  "checkedAt": "2026-12-06T09:26:54.746Z",
+  "checkedAt": "2026-12-07T09:31:33.847Z",
   "currentWpVersion": "7.1.5",
   "wordpressUpdate": null,
-  "pluginUpdates": [],
+  "pluginUpdates": [
+    {
+      "name": "admin-site-enhancements",
+      "version": "9.5.0",
+      "update_version": "9.5.1"
+    },
+    {
+      "name": "simple-history",
+      "version": "5.37.1",
+      "update_version": "5.38.0"
+    }
+  ],
   "phpVersion": null
 }

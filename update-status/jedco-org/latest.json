@@ -1,10 +1,20 @@
 {
   "slug": "jedco-org",
   "url": "https://jedco.org/",
-  "checkedAt": "2026-12-06T09:26:47.889Z",
+  "checkedAt": "2026-12-07T09:31:28.502Z",
   "currentWpVersion": "7.1.5",
   "wordpressUpdate": null,
   "pluginUpdates": [
+    {
+      "name": "admin-site-enhancements",
+      "version": "9.5.0",
+      "update_version": "9.5.1"
+    },
+    {
+      "name": "block-visibility",
+      "version": "3.8.1",
+      "update_version": "3.8.2"
+    },
     {
       "name": "fluentformpro",
       "version": "6.2.17",

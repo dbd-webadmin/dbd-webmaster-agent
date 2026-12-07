@@ -1,10 +1,20 @@
 {
   "slug": "henrico-com",
   "url": "https://henrico.com/",
-  "checkedAt": "2026-12-06T09:27:28.265Z",
+  "checkedAt": "2026-12-07T09:31:57.198Z",
   "currentWpVersion": "7.1.5",
   "wordpressUpdate": null,
   "pluginUpdates": [
+    {
+      "name": "admin-site-enhancements",
+      "version": "9.5.0",
+      "update_version": "9.5.1"
+    },
+    {
+      "name": "block-visibility",
+      "version": "3.8.1",
+      "update_version": "3.8.2"
+    },
     {
       "name": "fluentform",
       "version": "6.2.17",
