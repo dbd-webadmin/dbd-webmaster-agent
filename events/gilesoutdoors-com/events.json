@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-07T13:50:44.624Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "admin-site-enhancements/admin-site-enhancements.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-04T05:58:43.125Z",
     "type": "plugin_update",
     "data": {
@@ -481,16 +491,6 @@
     "data": {
       "event": "core_update",
       "version": "7.1"
-    }
-  },
-  {
-    "receivedAt": "2026-08-24T16:24:56.209Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "fluentform/fluentform.php"
-      ]
     }
   }
 ]
