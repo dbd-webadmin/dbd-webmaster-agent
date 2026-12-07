@@ -5,11 +5,19 @@
     "lastSeen": "2026-12-07T13:31:38.806Z"
   },
   "loginSuccess": {
-    "count": 141,
-    "lastSeen": "2026-12-04T14:05:42.215Z",
-    "lastUser": "KGoller"
+    "count": 142,
+    "lastSeen": "2026-12-07T13:53:33.311Z",
+    "lastUser": "Candace"
   },
   "recentEvents": [
+    {
+      "type": "login_success",
+      "time": "2026-12-07T13:53:33.311Z",
+      "data": {
+        "event": "login_success",
+        "user": "Candace"
+      }
+    },
     {
       "type": "login_success",
       "time": "2026-12-04T14:05:42.215Z",
@@ -173,15 +181,7 @@
         "event": "login_success",
         "user": "KGoller"
       }
-    },
-    {
-      "type": "login_success",
-      "time": "2026-11-12T00:53:13.728Z",
-      "data": {
-        "event": "login_success",
-        "user": "dconnell"
-      }
     }
   ],
-  "lastCommitAt": "2026-12-07T13:31:38.806Z"
+  "lastCommitAt": "2026-12-07T13:53:33.311Z"
 }
