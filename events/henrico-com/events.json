@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-07T13:52:51.975Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "google-site-kit/google-site-kit.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-07T13:52:47.752Z",
     "type": "plugin_update",
     "data": {
@@ -478,16 +488,6 @@
       "event": "plugin_update",
       "plugins": [
         "advanced-custom-fields-pro/acf.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-09-14T12:22:17.110Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "admin-site-enhancements/admin-site-enhancements.php"
       ]
     }
   }
