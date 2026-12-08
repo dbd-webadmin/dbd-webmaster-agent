@@ -5,11 +5,19 @@
     "lastSeen": "2026-12-08T05:38:25.298Z"
   },
   "loginSuccess": {
-    "count": 53,
-    "lastSeen": "2026-12-05T06:39:26.062Z",
+    "count": 54,
+    "lastSeen": "2026-12-08T19:07:57.979Z",
     "lastUser": "dylan"
   },
   "recentEvents": [
+    {
+      "type": "login_success",
+      "time": "2026-12-08T19:07:57.979Z",
+      "data": {
+        "event": "login_success",
+        "user": "dylan"
+      }
+    },
     {
       "type": "user_registered",
       "time": "2026-12-06T02:44:43.718Z",
@@ -179,15 +187,7 @@
         "event": "login_success",
         "user": "dylan"
       }
-    },
-    {
-      "type": "login_success",
-      "time": "2026-10-19T17:43:41.812Z",
-      "data": {
-        "event": "login_success",
-        "user": "dylan"
-      }
     }
   ],
-  "lastCommitAt": "2026-12-08T05:38:25.298Z"
+  "lastCommitAt": "2026-12-08T19:07:57.979Z"
 }
