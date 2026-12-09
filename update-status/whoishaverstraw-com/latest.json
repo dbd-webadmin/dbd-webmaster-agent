@@ -1,14 +1,23 @@
 {
   "slug": "whoishaverstraw-com",
   "url": "https://whoishaverstraw.com/",
-  "checkedAt": "2026-12-08T09:29:21.208Z",
+  "checkedAt": "2026-12-09T09:33:25.172Z",
   "currentWpVersion": "7.1.5",
-  "wordpressUpdate": null,
+  "wordpressUpdate": {
+    "version": "7.2",
+    "update_type": "major",
+    "package_url": "https://downloads.wordpress.org/release/wordpress-7.2.zip"
+  },
   "pluginUpdates": [
     {
       "name": "oxygen",
       "version": "4.9.6",
       "update_version": "4.9.8"
+    },
+    {
+      "name": "seo-by-rank-math",
+      "version": "1.0.283",
+      "update_version": "1.0.284"
     },
     {
       "name": "google-site-kit",

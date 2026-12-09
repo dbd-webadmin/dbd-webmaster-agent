@@ -1,9 +1,15 @@
 {
   "slug": "henrico-com",
   "url": "https://henrico.com/",
-  "checkedAt": "2026-12-08T09:29:02.910Z",
-  "currentWpVersion": "7.1.5",
+  "checkedAt": "2026-12-09T09:33:08.759Z",
+  "currentWpVersion": "7.2",
   "wordpressUpdate": null,
-  "pluginUpdates": [],
+  "pluginUpdates": [
+    {
+      "name": "seo-by-rank-math",
+      "version": "1.0.283",
+      "update_version": "1.0.284"
+    }
+  ],
   "phpVersion": null
 }

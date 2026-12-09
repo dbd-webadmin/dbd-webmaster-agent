@@ -1,10 +1,19 @@
 {
   "slug": "highcountrypathways-org",
   "url": "https://highcountrypathways.org/",
-  "checkedAt": "2026-12-08T09:30:11.601Z",
+  "checkedAt": "2026-12-09T09:34:12.791Z",
   "currentWpVersion": "7.1.5",
-  "wordpressUpdate": null,
+  "wordpressUpdate": {
+    "version": "7.2",
+    "update_type": "major",
+    "package_url": "https://downloads.wordpress.org/release/wordpress-7.2.zip"
+  },
   "pluginUpdates": [
+    {
+      "name": "seo-by-rank-math",
+      "version": "1.0.283",
+      "update_version": "1.0.284"
+    },
     {
       "name": "google-site-kit",
       "version": "1.192.0",

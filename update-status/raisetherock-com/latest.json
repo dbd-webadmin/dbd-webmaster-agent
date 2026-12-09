@@ -1,9 +1,19 @@
 {
   "slug": "raisetherock-com",
   "url": "https://www.raisetherock.com/",
-  "checkedAt": "2026-12-08T09:29:24.409Z",
+  "checkedAt": "2026-12-09T09:33:28.127Z",
   "currentWpVersion": "7.1.5",
-  "wordpressUpdate": null,
-  "pluginUpdates": [],
+  "wordpressUpdate": {
+    "version": "7.2",
+    "update_type": "major",
+    "package_url": "https://downloads.wordpress.org/release/wordpress-7.2.zip"
+  },
+  "pluginUpdates": [
+    {
+      "name": "seo-by-rank-math",
+      "version": "1.0.283",
+      "update_version": "1.0.284"
+    }
+  ],
   "phpVersion": null
 }

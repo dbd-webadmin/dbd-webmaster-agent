@@ -1,9 +1,13 @@
 {
   "slug": "tellingourpendletonstory-org",
   "url": "https://tellingourpendletonstory.org/",
-  "checkedAt": "2026-12-08T09:28:54.797Z",
+  "checkedAt": "2026-12-09T09:33:01.227Z",
   "currentWpVersion": "7.1.5",
-  "wordpressUpdate": null,
+  "wordpressUpdate": {
+    "version": "7.2",
+    "update_type": "major",
+    "package_url": "https://downloads.wordpress.org/release/wordpress-7.2.zip"
+  },
   "pluginUpdates": [
     {
       "name": "admin-site-enhancements",
@@ -14,6 +18,16 @@
       "name": "fluent-smtp",
       "version": "2.4.5",
       "update_version": "2.5.0"
+    },
+    {
+      "name": "hostinger",
+      "version": "3.0.84",
+      "update_version": "3.0.85"
+    },
+    {
+      "name": "seo-by-rank-math",
+      "version": "1.0.283",
+      "update_version": "1.0.284"
     },
     {
       "name": "google-site-kit",

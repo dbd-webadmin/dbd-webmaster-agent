@@ -1,14 +1,28 @@
 {
   "slug": "elevatemitchell-com",
   "url": "https://elevatemitchell.com/",
-  "checkedAt": "2026-12-08T09:29:10.443Z",
+  "checkedAt": "2026-12-09T09:33:14.936Z",
   "currentWpVersion": "7.1.5",
-  "wordpressUpdate": null,
+  "wordpressUpdate": {
+    "version": "7.2",
+    "update_type": "major",
+    "package_url": "https://downloads.wordpress.org/release/wordpress-7.2.zip"
+  },
   "pluginUpdates": [
     {
       "name": "admin-site-enhancements",
       "version": "9.5.0",
       "update_version": "9.5.1"
+    },
+    {
+      "name": "hostinger",
+      "version": "3.0.84",
+      "update_version": "3.0.85"
+    },
+    {
+      "name": "seo-by-rank-math",
+      "version": "1.0.283",
+      "update_version": "1.0.284"
     },
     {
       "name": "google-site-kit",

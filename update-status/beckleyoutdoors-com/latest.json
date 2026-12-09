@@ -1,10 +1,19 @@
 {
   "slug": "beckleyoutdoors-com",
   "url": "https://beckleyoutdoors.com/",
-  "checkedAt": "2026-12-08T09:29:59.438Z",
+  "checkedAt": "2026-12-09T09:34:06.044Z",
   "currentWpVersion": "7.1.5",
-  "wordpressUpdate": null,
+  "wordpressUpdate": {
+    "version": "7.2",
+    "update_type": "major",
+    "package_url": "https://downloads.wordpress.org/release/wordpress-7.2.zip"
+  },
   "pluginUpdates": [
+    {
+      "name": "seo-by-rank-math",
+      "version": "1.0.283",
+      "update_version": "1.0.284"
+    },
     {
       "name": "google-site-kit",
       "version": "1.192.0",
