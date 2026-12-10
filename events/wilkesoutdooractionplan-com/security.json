@@ -5,11 +5,19 @@
     "lastSeen": "2026-12-08T05:04:38.792Z"
   },
   "loginSuccess": {
-    "count": 16,
-    "lastSeen": "2026-11-30T13:47:56.363Z",
+    "count": 17,
+    "lastSeen": "2026-12-10T19:21:14.086Z",
     "lastUser": "admin"
   },
   "recentEvents": [
+    {
+      "type": "login_success",
+      "time": "2026-12-10T19:21:14.086Z",
+      "data": {
+        "event": "login_success",
+        "user": "admin"
+      }
+    },
     {
       "type": "login_success",
       "time": "2026-11-30T13:47:56.363Z",
@@ -139,5 +147,5 @@
       }
     }
   ],
-  "lastCommitAt": "2026-12-08T05:04:38.792Z"
+  "lastCommitAt": "2026-12-10T19:21:14.086Z"
 }
