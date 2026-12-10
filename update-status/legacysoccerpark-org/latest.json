@@ -1,7 +1,7 @@
 {
   "slug": "legacysoccerpark-org",
   "url": "https://legacysoccerpark.org/",
-  "checkedAt": "2026-12-09T09:33:57.547Z",
+  "checkedAt": "2026-12-10T09:34:10.524Z",
   "currentWpVersion": "7.1.5",
   "wordpressUpdate": {
     "version": "7.2",
@@ -23,6 +23,11 @@
       "name": "google-site-kit",
       "version": "1.192.0",
       "update_version": "1.193.0"
+    },
+    {
+      "name": "superb-blocks",
+      "version": "4.2.7",
+      "update_version": "4.2.8"
     }
   ],
   "phpVersion": null

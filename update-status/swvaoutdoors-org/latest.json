@@ -1,7 +1,7 @@
 {
   "slug": "swvaoutdoors-org",
   "url": "https://swvaoutdoors.org/",
-  "checkedAt": "2026-12-09T09:33:31.441Z",
+  "checkedAt": "2026-12-10T09:33:40.240Z",
   "currentWpVersion": "7.1.5",
   "wordpressUpdate": {
     "version": "7.2",
@@ -13,6 +13,11 @@
       "name": "admin-site-enhancements",
       "version": "9.5.0",
       "update_version": "9.5.1"
+    },
+    {
+      "name": "forget-spam-comment",
+      "version": "1.1.9",
+      "update_version": "1.1.20"
     },
     {
       "name": "oxygen",
