@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-10T19:17:41.813Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "seo-by-rank-math/rank-math.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-10T19:17:35.714Z",
     "type": "plugin_update",
     "data": {
@@ -480,16 +490,6 @@
       "event": "plugin_update",
       "plugins": [
         "oxygen/functions.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-08-18T13:00:00.574Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "litespeed-cache/litespeed-cache.php"
       ]
     }
   }
