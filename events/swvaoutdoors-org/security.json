@@ -5,11 +5,19 @@
     "lastSeen": "2026-12-08T14:44:09.593Z"
   },
   "loginSuccess": {
-    "count": 16,
-    "lastSeen": "2026-11-30T13:45:34.388Z",
+    "count": 17,
+    "lastSeen": "2026-12-10T19:17:16.028Z",
     "lastUser": "admin@dbdplanning.com"
   },
   "recentEvents": [
+    {
+      "type": "login_success",
+      "time": "2026-12-10T19:17:16.028Z",
+      "data": {
+        "event": "login_success",
+        "user": "admin@dbdplanning.com"
+      }
+    },
     {
       "type": "login_success",
       "time": "2026-11-30T13:45:34.388Z",
@@ -139,5 +147,5 @@
       }
     }
   ],
-  "lastCommitAt": "2026-12-08T14:44:09.593Z"
+  "lastCommitAt": "2026-12-10T19:17:16.028Z"
 }
