@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-10T19:20:32.989Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "seo-by-rank-math/rank-math.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-10T19:20:29.361Z",
     "type": "plugin_update",
     "data": {
@@ -459,14 +469,6 @@
       "plugins": [
         "easy-code-manager/easy-code-manager.php"
       ]
-    }
-  },
-  {
-    "receivedAt": "2026-08-13T05:06:40.004Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": []
     }
   }
 ]
