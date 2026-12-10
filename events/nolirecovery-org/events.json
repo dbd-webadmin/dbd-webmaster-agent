@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-10T19:14:25.250Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "seo-by-rank-math/rank-math.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-10T19:14:21.603Z",
     "type": "plugin_update",
     "data": {
@@ -481,14 +491,6 @@
       "plugins": [
         "webp-uploads/load.php"
       ]
-    }
-  },
-  {
-    "receivedAt": "2026-07-02T06:53:33.924Z",
-    "type": "login_failed",
-    "data": {
-      "event": "login_failed",
-      "user": "admindbdplanning-com"
     }
   }
 ]
