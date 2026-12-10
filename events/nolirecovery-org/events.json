@@ -1,5 +1,13 @@
 [
   {
+    "receivedAt": "2026-12-10T19:14:39.922Z",
+    "type": "core_update",
+    "data": {
+      "event": "core_update",
+      "version": "7.2"
+    }
+  },
+  {
     "receivedAt": "2026-12-10T19:14:28.837Z",
     "type": "plugin_update",
     "data": {
@@ -480,16 +488,6 @@
       "event": "plugin_update",
       "plugins": [
         "fluentform/fluentform.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-07-10T18:10:43.385Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "seo-by-rank-math/rank-math.php"
       ]
     }
   }
