@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-10T19:20:29.361Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "forget-spam-comment/forget-spam-comment.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-11-30T13:47:35.360Z",
     "type": "plugin_update",
     "data": {
@@ -453,14 +463,6 @@
   },
   {
     "receivedAt": "2026-08-13T05:06:40.004Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": []
-    }
-  },
-  {
-    "receivedAt": "2026-08-13T05:06:33.634Z",
     "type": "plugin_update",
     "data": {
       "event": "plugin_update",
