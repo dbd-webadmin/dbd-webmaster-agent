@@ -1,5 +1,13 @@
 [
   {
+    "receivedAt": "2026-12-10T19:15:53.761Z",
+    "type": "core_update",
+    "data": {
+      "event": "core_update",
+      "version": "7.2"
+    }
+  },
+  {
     "receivedAt": "2026-12-07T13:54:24.301Z",
     "type": "plugin_update",
     "data": {
@@ -480,16 +488,6 @@
       "event": "plugin_update",
       "plugins": [
         "admin-site-enhancements/admin-site-enhancements.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-08-06T20:05:29.160Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "litespeed-cache/litespeed-cache.php"
       ]
     }
   }
