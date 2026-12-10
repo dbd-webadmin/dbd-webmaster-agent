@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-10T19:00:19.039Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "seo-by-rank-math/rank-math.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-10T19:00:01.290Z",
     "type": "plugin_update",
     "data": {
@@ -476,16 +486,6 @@
       "event": "plugin_update",
       "plugins": [
         "elementor/elementor.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-11-05T14:41:14.939Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "advanced-custom-fields-pro/acf.php"
       ]
     }
   }
