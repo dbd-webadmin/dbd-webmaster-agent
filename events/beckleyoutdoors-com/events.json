@@ -1,5 +1,13 @@
 [
   {
+    "receivedAt": "2026-12-10T19:27:50.418Z",
+    "type": "core_update",
+    "data": {
+      "event": "core_update",
+      "version": "7.2"
+    }
+  },
+  {
     "receivedAt": "2026-12-10T19:27:39.680Z",
     "type": "plugin_update",
     "data": {
@@ -445,14 +453,6 @@
   },
   {
     "receivedAt": "2026-07-02T02:16:56.451Z",
-    "type": "login_failed",
-    "data": {
-      "event": "login_failed",
-      "user": "admin"
-    }
-  },
-  {
-    "receivedAt": "2026-07-02T02:16:45.810Z",
     "type": "login_failed",
     "data": {
       "event": "login_failed",
