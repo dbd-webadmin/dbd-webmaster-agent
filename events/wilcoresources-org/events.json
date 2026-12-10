@@ -1,5 +1,13 @@
 [
   {
+    "receivedAt": "2026-12-10T19:26:07.788Z",
+    "type": "core_update",
+    "data": {
+      "event": "core_update",
+      "version": "7.2"
+    }
+  },
+  {
     "receivedAt": "2026-12-10T19:25:51.543Z",
     "type": "plugin_update",
     "data": {
@@ -453,14 +461,6 @@
     "data": {
       "event": "plugin_update",
       "plugins": []
-    }
-  },
-  {
-    "receivedAt": "2026-08-18T13:12:00.444Z",
-    "type": "core_update",
-    "data": {
-      "event": "core_update",
-      "version": "7.0.4"
     }
   }
 ]
