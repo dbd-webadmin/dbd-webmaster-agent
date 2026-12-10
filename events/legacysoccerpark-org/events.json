@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-10T19:26:48.529Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "superb-blocks/plugin.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-10T19:26:44.756Z",
     "type": "plugin_update",
     "data": {
@@ -478,16 +488,6 @@
       "event": "plugin_update",
       "plugins": [
         "google-site-kit/google-site-kit.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-08-18T13:13:35.484Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "seo-by-rank-math/rank-math.php"
       ]
     }
   }
