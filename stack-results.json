@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:22:12.880Z",
+  "updatedAt": "2026-12-11T07:21:06.714Z",
   "sites": [
     {
       "url": "https://destinationbydesign.com",
@@ -40,7 +40,7 @@
     {
       "url": "https://destinationswva.org/",
       "name": "Destination SWVA",
-      "dnsTtl": 299,
+      "dnsTtl": 300,
       "wordpress": true,
       "wpVersion": null,
       "builder": "Gutenberg",
@@ -49,7 +49,7 @@
     {
       "url": "https://visitridgwayco.com/",
       "name": "Visit Ridgway Colorado",
-      "dnsTtl": 600,
+      "dnsTtl": 599,
       "wordpress": false,
       "wpVersion": null,
       "builder": null,
@@ -67,7 +67,7 @@
     {
       "url": "https://gilesoutdoors.com/",
       "name": "Giles Outdoors",
-      "dnsTtl": 300,
+      "dnsTtl": 299,
       "wordpress": true,
       "wpVersion": null,
       "builder": "Gutenberg",
@@ -76,7 +76,7 @@
     {
       "url": "https://henrico.com/",
       "name": "Henrico EDA",
-      "dnsTtl": 1799,
+      "dnsTtl": 1800,
       "wordpress": true,
       "wpVersion": null,
       "builder": "Gutenberg",
@@ -94,7 +94,7 @@
     {
       "url": "https://discoverfortmill.org/",
       "name": "Discover Fort Mill",
-      "dnsTtl": 300,
+      "dnsTtl": 299,
       "wordpress": true,
       "wpVersion": "7.1.5",
       "builder": "Elementor",
@@ -103,7 +103,7 @@
     {
       "url": "https://tourtalbot.org/",
       "name": "Talbot County",
-      "dnsTtl": 1799,
+      "dnsTtl": 1800,
       "wordpress": true,
       "wpVersion": null,
       "builder": "Gutenberg",
@@ -121,7 +121,7 @@
     {
       "url": "https://nolirecovery.org/",
       "name": "Nolichucky Recovery Initiative",
-      "dnsTtl": 300,
+      "dnsTtl": 299,
       "wordpress": true,
       "wpVersion": null,
       "builder": "Gutenberg",
@@ -130,16 +130,16 @@
     {
       "url": "https://adventuremeadowriver.com/",
       "name": "Adventure Meadow River",
-      "dnsTtl": 299,
+      "dnsTtl": 300,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": "oxygen-is-not-a-theme"
     },
     {
       "url": "https://whoishaverstraw.com/",
       "name": "Who is Haverstraw?",
-      "dnsTtl": 299,
+      "dnsTtl": 300,
       "wordpress": true,
       "wpVersion": "7.1.5",
       "builder": "Gutenberg",
@@ -159,7 +159,7 @@
       "name": "Friends of SWVA",
       "dnsTtl": 300,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": "oxygen-is-not-a-theme"
     },
@@ -168,7 +168,7 @@
       "name": "Moving Together Madison - Mayodan",
       "dnsTtl": 300,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": "oxygen-is-not-a-theme"
     },
@@ -177,23 +177,23 @@
       "name": "Imagine Watauga",
       "dnsTtl": 300,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": "oxygen-is-not-a-theme"
     },
     {
       "url": "https://winklercreek.com/",
       "name": "Winklers Creek Park",
-      "dnsTtl": 300,
+      "dnsTtl": 299,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": "oxygen-is-not-a-theme"
     },
     {
       "url": "https://www.rutherfordbound.com/",
       "name": "Rutherford Bound",
-      "dnsTtl": 136,
+      "dnsTtl": 99,
       "wordpress": false,
       "wpVersion": null,
       "builder": null,
@@ -204,7 +204,7 @@
       "name": "Wilkes Outdoor Action Plan",
       "dnsTtl": 300,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": null
     },
@@ -213,7 +213,7 @@
       "name": "Cortland County Food Map",
       "dnsTtl": 300,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": "twentytwentyfour"
     },
@@ -231,7 +231,7 @@
       "name": "Legacy Soccer Park",
       "dnsTtl": 300,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": "oxygen-is-not-a-theme"
     },
@@ -249,7 +249,7 @@
       "name": "Beckley Outdoors Action Plan",
       "dnsTtl": 300,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": "oxygen-is-not-a-theme"
     },
@@ -266,17 +266,17 @@
       "url": "https://highcountrypathways.org/",
       "name": "High Country Pathways",
       "dnsTtl": 300,
-      "wordpress": true,
+      "wordpress": false,
       "wpVersion": null,
-      "builder": "Gutenberg",
-      "theme": "twentytwentyfour"
+      "builder": null,
+      "theme": null
     },
     {
       "url": "https://uniontourismplan.com/",
       "name": "Union County Tourism Plan",
       "dnsTtl": 300,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": "oxygen-is-not-a-theme"
     },
