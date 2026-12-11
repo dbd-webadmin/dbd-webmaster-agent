@@ -1,28 +1,19 @@
 {
   "slug": "wilkesoutdooractionplan-com",
   "url": "https://wilkesoutdooractionplan.com/",
-  "checkedAt": "2026-12-10T09:33:55.895Z",
-  "currentWpVersion": "7.1.5",
-  "wordpressUpdate": {
-    "version": "7.2",
-    "update_type": "major",
-    "package_url": "https://downloads.wordpress.org/release/wordpress-7.2.zip"
-  },
+  "checkedAt": "2026-12-11T09:32:57.127Z",
+  "currentWpVersion": "7.2",
+  "wordpressUpdate": null,
   "pluginUpdates": [
     {
-      "name": "forget-spam-comment",
-      "version": "1.1.9",
-      "update_version": "1.1.20"
+      "name": "jetpack",
+      "version": "16.4",
+      "update_version": "16.5"
     },
     {
-      "name": "seo-by-rank-math",
-      "version": "1.0.283",
-      "update_version": "1.0.284"
-    },
-    {
-      "name": "google-site-kit",
-      "version": "1.192.0",
-      "update_version": "1.193.0"
+      "name": "litespeed-cache",
+      "version": "7.9.4",
+      "update_version": "7.9.5"
     }
   ],
   "phpVersion": null

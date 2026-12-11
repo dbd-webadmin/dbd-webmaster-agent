@@ -1,38 +1,19 @@
 {
   "slug": "swvaoutdoors-org",
   "url": "https://swvaoutdoors.org/",
-  "checkedAt": "2026-12-10T09:33:40.240Z",
-  "currentWpVersion": "7.1.5",
-  "wordpressUpdate": {
-    "version": "7.2",
-    "update_type": "major",
-    "package_url": "https://downloads.wordpress.org/release/wordpress-7.2.zip"
-  },
+  "checkedAt": "2026-12-11T09:32:43.538Z",
+  "currentWpVersion": "7.2",
+  "wordpressUpdate": null,
   "pluginUpdates": [
     {
-      "name": "admin-site-enhancements",
-      "version": "9.5.0",
-      "update_version": "9.5.1"
-    },
-    {
-      "name": "forget-spam-comment",
-      "version": "1.1.9",
-      "update_version": "1.1.20"
+      "name": "litespeed-cache",
+      "version": "7.9.4",
+      "update_version": "7.9.5"
     },
     {
       "name": "oxygen",
       "version": "4.9.6",
       "update_version": "4.9.8"
-    },
-    {
-      "name": "seo-by-rank-math",
-      "version": "1.0.283",
-      "update_version": "1.0.284"
-    },
-    {
-      "name": "google-site-kit",
-      "version": "1.192.0",
-      "update_version": "1.193.0"
     }
   ],
   "phpVersion": null

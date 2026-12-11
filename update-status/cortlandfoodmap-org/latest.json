@@ -1,28 +1,19 @@
 {
   "slug": "cortlandfoodmap-org",
   "url": "https://cortlandfoodmap.org/",
-  "checkedAt": "2026-12-10T09:33:59.578Z",
-  "currentWpVersion": "7.1.5",
-  "wordpressUpdate": {
-    "version": "7.2",
-    "update_type": "major",
-    "package_url": "https://downloads.wordpress.org/release/wordpress-7.2.zip"
-  },
+  "checkedAt": "2026-12-11T09:33:01.020Z",
+  "currentWpVersion": "7.2",
+  "wordpressUpdate": null,
   "pluginUpdates": [
     {
-      "name": "block-visibility",
-      "version": "3.8.1",
-      "update_version": "3.8.2"
+      "name": "advanced-custom-fields-pro",
+      "version": "6.8.12",
+      "update_version": "6.8.13"
     },
     {
-      "name": "seo-by-rank-math",
-      "version": "1.0.283",
-      "update_version": "1.0.284"
-    },
-    {
-      "name": "google-site-kit",
-      "version": "1.192.0",
-      "update_version": "1.193.0"
+      "name": "litespeed-cache",
+      "version": "7.9.4",
+      "update_version": "7.9.5"
     }
   ],
   "phpVersion": null
