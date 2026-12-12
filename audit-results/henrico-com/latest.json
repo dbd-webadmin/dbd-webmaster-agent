@@ -1,14 +1,20 @@
 {
   "url": "https://henrico.com/",
   "name": "Henrico EDA",
-  "auditedAt": "2026-12-04T08:25:20.754Z",
-  "durationMs": 45065,
+  "auditedAt": "2026-12-12T08:27:47.388Z",
+  "durationMs": 41273,
   "pagesChecked": 30,
   "crawlBlocked": false,
-  "brokenLinks": [],
+  "brokenLinks": [
+    {
+      "url": "https://henrico.com/event/eda-nominating-committee-meeting/",
+      "status": 500,
+      "ok": false
+    }
+  ],
   "brokenImages": [],
   "pageSpeed": {
-    "mobile": 72,
-    "desktop": null
+    "mobile": 86,
+    "desktop": 87
   }
 }
