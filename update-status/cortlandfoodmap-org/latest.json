@@ -1,7 +1,7 @@
 {
   "slug": "cortlandfoodmap-org",
   "url": "https://cortlandfoodmap.org/",
-  "checkedAt": "2026-12-11T09:33:01.020Z",
+  "checkedAt": "2026-12-13T09:32:12.042Z",
   "currentWpVersion": "7.2",
   "wordpressUpdate": null,
   "pluginUpdates": [
@@ -14,6 +14,11 @@
       "name": "litespeed-cache",
       "version": "7.9.4",
       "update_version": "7.9.5"
+    },
+    {
+      "name": "svg-support",
+      "version": "2.6.4",
+      "update_version": "2.6.5"
     }
   ],
   "phpVersion": null

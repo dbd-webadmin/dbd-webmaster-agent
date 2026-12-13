@@ -1,10 +1,20 @@
 {
   "slug": "tourtalbot-org",
   "url": "https://tourtalbot.org/",
-  "checkedAt": "2026-12-11T09:32:23.471Z",
+  "checkedAt": "2026-12-13T09:30:59.964Z",
   "currentWpVersion": "7.2",
   "wordpressUpdate": null,
   "pluginUpdates": [
+    {
+      "name": "fluentform",
+      "version": "6.2.18",
+      "update_version": "7.0.0"
+    },
+    {
+      "name": "fluentformpro",
+      "version": "6.2.18",
+      "update_version": "7.0.0"
+    },
     {
       "name": "litespeed-cache",
       "version": "7.9.4",
