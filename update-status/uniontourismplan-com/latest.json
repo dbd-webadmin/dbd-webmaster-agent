@@ -1,9 +1,15 @@
 {
   "slug": "uniontourismplan-com",
   "url": "https://uniontourismplan.com/",
-  "checkedAt": "2026-12-13T09:32:59.229Z",
+  "checkedAt": "2026-12-14T09:37:15.925Z",
   "currentWpVersion": "7.2",
   "wordpressUpdate": null,
-  "pluginUpdates": [],
+  "pluginUpdates": [
+    {
+      "name": "admin-site-enhancements",
+      "version": "9.5.1",
+      "update_version": "9.5.2"
+    }
+  ],
   "phpVersion": null
 }
