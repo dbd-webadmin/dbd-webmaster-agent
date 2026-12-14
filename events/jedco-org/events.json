@@ -1,5 +1,13 @@
 [
   {
+    "receivedAt": "2026-12-14T21:27:26.373Z",
+    "type": "user_login",
+    "data": {
+      "event": "user_login",
+      "user": "kscram"
+    }
+  },
+  {
     "receivedAt": "2026-12-14T20:12:46.486Z",
     "type": "user_login",
     "data": {
@@ -443,14 +451,6 @@
   },
   {
     "receivedAt": "2026-11-02T14:17:53.485Z",
-    "type": "user_login",
-    "data": {
-      "event": "user_login",
-      "user": "scott"
-    }
-  },
-  {
-    "receivedAt": "2026-10-29T20:55:01.306Z",
     "type": "user_login",
     "data": {
       "event": "user_login",
