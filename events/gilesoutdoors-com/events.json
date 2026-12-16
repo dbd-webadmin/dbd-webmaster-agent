@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-16T06:02:29.216Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": {
+        "fluentform/fluentform.php": "fluentform/fluentform.php"
+      }
+    }
+  },
+  {
     "receivedAt": "2026-12-07T13:50:48.880Z",
     "type": "plugin_update",
     "data": {
@@ -483,16 +493,6 @@
       "plugins": [
         "hostinger/hostinger.php"
       ]
-    }
-  },
-  {
-    "receivedAt": "2026-08-28T05:41:24.131Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": {
-        "seo-by-rank-math/rank-math.php": "seo-by-rank-math/rank-math.php"
-      }
     }
   }
 ]
