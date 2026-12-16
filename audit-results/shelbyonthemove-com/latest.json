@@ -1,25 +1,14 @@
 {
   "url": "https://shelbyonthemove.com/",
   "name": "Shelby on the Move",
-  "auditedAt": "2026-12-08T08:26:28.025Z",
-  "durationMs": 34653,
-  "pagesChecked": 26,
-  "crawlBlocked": false,
-  "brokenLinks": [
-    {
-      "url": "https://shelbyonthemove.com/xmlrpc.php",
-      "status": 405,
-      "ok": false
-    },
-    {
-      "url": "https://shelbyonthemove.com/cdn-cgi/l/email-protection",
-      "status": 404,
-      "ok": false
-    }
-  ],
-  "brokenImages": [],
+  "auditedAt": "2026-12-16T08:27:15.539Z",
+  "durationMs": 26368,
+  "pagesChecked": 1,
+  "crawlBlocked": true,
+  "brokenLinks": null,
+  "brokenImages": null,
   "pageSpeed": {
-    "mobile": 62,
-    "desktop": 64
+    "mobile": 54,
+    "desktop": 89
   }
 }

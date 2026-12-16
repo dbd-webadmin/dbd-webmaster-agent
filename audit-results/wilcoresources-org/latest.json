@@ -1,20 +1,14 @@
 {
   "url": "https://wilcoresources.org/",
   "name": "Wilkes County Food Guide",
-  "auditedAt": "2026-12-08T08:25:21.651Z",
-  "durationMs": 28600,
+  "auditedAt": "2026-12-16T08:26:28.805Z",
+  "durationMs": 36265,
   "pagesChecked": 15,
   "crawlBlocked": false,
-  "brokenLinks": [
-    {
-      "url": "https://wilcoresources.org/xmlrpc.php",
-      "status": 405,
-      "ok": false
-    }
-  ],
+  "brokenLinks": [],
   "brokenImages": [],
   "pageSpeed": {
-    "mobile": 93,
-    "desktop": 100
+    "mobile": 90,
+    "desktop": 99
   }
 }
