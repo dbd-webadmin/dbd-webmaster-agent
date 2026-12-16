@@ -1,15 +1,10 @@
 {
   "slug": "destinationswva-org",
   "url": "https://destinationswva.org/",
-  "checkedAt": "2026-12-15T09:33:15.873Z",
+  "checkedAt": "2026-12-16T09:27:27.758Z",
   "currentWpVersion": "7.2",
   "wordpressUpdate": null,
   "pluginUpdates": [
-    {
-      "name": "fluentform",
-      "version": "6.2.18",
-      "update_version": "7.0.0"
-    },
     {
       "name": "litespeed-cache",
       "version": "7.9.4",
@@ -19,6 +14,11 @@
       "name": "seo-by-rank-math",
       "version": "1.0.284",
       "update_version": "1.0.285"
+    },
+    {
+      "name": "google-site-kit",
+      "version": "1.193.0",
+      "update_version": "1.194.0"
     }
   ],
   "phpVersion": null
