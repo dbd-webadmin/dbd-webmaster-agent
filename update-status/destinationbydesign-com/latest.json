@@ -1,7 +1,7 @@
 {
   "slug": "destinationbydesign-com",
   "url": "https://destinationbydesign.com",
-  "checkedAt": "2026-12-16T09:26:59.632Z",
+  "checkedAt": "2026-12-17T09:27:37.964Z",
   "currentWpVersion": "7.2",
   "wordpressUpdate": null,
   "pluginUpdates": [
@@ -11,6 +11,11 @@
       "update_version": "6.8.13.1"
     },
     {
+      "name": "easy-code-manager",
+      "version": "10.58",
+      "update_version": "10.60"
+    },
+    {
       "name": "formidable",
       "version": "7.1.1",
       "update_version": "7.2"
@@ -18,17 +23,12 @@
     {
       "name": "microsoft-clarity",
       "version": "0.10.40",
-      "update_version": "0.10.41"
+      "update_version": "0.10.42"
     },
     {
       "name": "seo-by-rank-math",
       "version": "1.0.284",
       "update_version": "1.0.285"
-    },
-    {
-      "name": "google-site-kit",
-      "version": "1.193.0",
-      "update_version": "1.194.0"
     }
   ],
   "phpVersion": "8.4.28"
