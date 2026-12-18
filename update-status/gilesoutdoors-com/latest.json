@@ -1,7 +1,7 @@
 {
   "slug": "gilesoutdoors-com",
   "url": "https://gilesoutdoors.com/",
-  "checkedAt": "2026-12-16T09:27:40.301Z",
+  "checkedAt": "2026-12-18T09:27:59.616Z",
   "currentWpVersion": "7.1.5",
   "wordpressUpdate": {
     "version": "7.2",
@@ -20,9 +20,14 @@
       "update_version": "2.5.0"
     },
     {
+      "name": "easy-code-manager",
+      "version": "10.58",
+      "update_version": "10.60"
+    },
+    {
       "name": "hostinger",
       "version": "3.0.84",
-      "update_version": "3.0.85"
+      "update_version": "3.0.87"
     },
     {
       "name": "litespeed-cache",
