@@ -1,8 +1,8 @@
 {
   "url": "https://tourtalbot.org/",
   "name": "Talbot County",
-  "auditedAt": "2026-12-12T08:31:13.190Z",
-  "durationMs": 101730,
+  "auditedAt": "2026-12-20T08:25:14.772Z",
+  "durationMs": 100480,
   "pagesChecked": 30,
   "crawlBlocked": false,
   "brokenLinks": [
@@ -14,6 +14,21 @@
     {
       "url": "https://tourtalbot.org/listing-guide/p/st-michaels-winery-66eb07483625521b93ba9ed6/",
       "status": 404,
+      "ok": false
+    },
+    {
+      "url": "https://tourtalbot.org/small-towns-big-sounds/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://tourtalbot.org/things-to-do-guide/history-heritage/frederick-douglass/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://tourtalbot.org/celebrate-black-history-year-round-2/",
+      "status": 500,
       "ok": false
     }
   ],
