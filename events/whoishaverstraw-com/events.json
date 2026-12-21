@@ -1,5 +1,13 @@
 [
   {
+    "receivedAt": "2026-12-21T13:59:16.465Z",
+    "type": "core_update",
+    "data": {
+      "event": "core_update",
+      "version": "7.2"
+    }
+  },
+  {
     "receivedAt": "2026-12-21T13:58:57.162Z",
     "type": "plugin_update",
     "data": {
@@ -480,16 +488,6 @@
       "event": "plugin_update",
       "plugins": [
         "oxygen/functions.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-07-28T20:15:30.801Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "google-site-kit/google-site-kit.php"
       ]
     }
   }
