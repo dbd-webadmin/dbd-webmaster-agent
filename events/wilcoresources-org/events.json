@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T14:20:37.096Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "advanced-custom-fields-pro/acf.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-10T19:26:07.788Z",
     "type": "core_update",
     "data": {
@@ -449,14 +459,6 @@
   },
   {
     "receivedAt": "2026-08-21T11:10:21.693Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": []
-    }
-  },
-  {
-    "receivedAt": "2026-08-20T11:13:46.039Z",
     "type": "plugin_update",
     "data": {
       "event": "plugin_update",
