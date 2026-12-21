@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T14:21:06.050Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "google-site-kit/google-site-kit.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-21T14:21:00.441Z",
     "type": "plugin_update",
     "data": {
@@ -461,14 +471,6 @@
   },
   {
     "receivedAt": "2026-09-01T23:11:02.269Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": []
-    }
-  },
-  {
-    "receivedAt": "2026-08-29T23:17:15.854Z",
     "type": "plugin_update",
     "data": {
       "event": "plugin_update",
