@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T14:19:47.611Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "seo-by-rank-math/rank-math.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-21T14:19:44.244Z",
     "type": "plugin_update",
     "data": {
@@ -475,14 +485,6 @@
       "plugins": [
         "advanced-custom-fields-pro/acf.php"
       ]
-    }
-  },
-  {
-    "receivedAt": "2026-07-10T18:21:39.971Z",
-    "type": "core_update",
-    "data": {
-      "event": "core_update",
-      "version": "7.0.1"
     }
   }
 ]
