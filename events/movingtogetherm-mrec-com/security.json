@@ -5,11 +5,19 @@
     "lastSeen": "2026-12-21T11:01:51.233Z"
   },
   "loginSuccess": {
-    "count": 18,
-    "lastSeen": "2026-12-10T19:18:15.412Z",
+    "count": 19,
+    "lastSeen": "2026-12-21T14:05:32.132Z",
     "lastUser": "movingtogetherm-mrec.com"
   },
   "recentEvents": [
+    {
+      "type": "login_success",
+      "time": "2026-12-21T14:05:32.132Z",
+      "data": {
+        "event": "login_success",
+        "user": "movingtogetherm-mrec.com"
+      }
+    },
     {
       "type": "login_success",
       "time": "2026-12-10T19:18:15.412Z",
@@ -155,5 +163,5 @@
       }
     }
   ],
-  "lastCommitAt": "2026-12-21T11:01:51.233Z"
+  "lastCommitAt": "2026-12-21T14:05:32.132Z"
 }
