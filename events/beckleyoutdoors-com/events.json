@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T14:22:53.829Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "easy-code-manager/easy-code-manager.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-10T19:27:50.418Z",
     "type": "core_update",
     "data": {
@@ -445,14 +455,6 @@
   },
   {
     "receivedAt": "2026-07-02T02:17:07.190Z",
-    "type": "login_failed",
-    "data": {
-      "event": "login_failed",
-      "user": "admin"
-    }
-  },
-  {
-    "receivedAt": "2026-07-02T02:16:56.451Z",
     "type": "login_failed",
     "data": {
       "event": "login_failed",
