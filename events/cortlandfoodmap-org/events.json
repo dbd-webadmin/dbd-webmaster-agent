@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T14:19:44.244Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "litespeed-cache/litespeed-cache.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-21T14:19:41.108Z",
     "type": "plugin_update",
     "data": {
@@ -473,16 +483,6 @@
     "data": {
       "event": "core_update",
       "version": "7.0.1"
-    }
-  },
-  {
-    "receivedAt": "2026-07-10T18:21:27.091Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "google-site-kit/google-site-kit.php"
-      ]
     }
   }
 ]
