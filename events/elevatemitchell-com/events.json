@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T13:56:09.061Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "hostinger/hostinger.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-21T13:56:06.281Z",
     "type": "plugin_update",
     "data": {
@@ -481,16 +491,6 @@
     "data": {
       "event": "core_update",
       "version": "7.1"
-    }
-  },
-  {
-    "receivedAt": "2026-08-24T16:28:19.600Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "hostinger/hostinger.php"
-      ]
     }
   }
 ]
