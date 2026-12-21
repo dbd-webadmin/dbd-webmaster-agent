@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T14:20:43.739Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "formidable/formidable.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-21T14:20:40.034Z",
     "type": "plugin_update",
     "data": {
@@ -457,14 +467,6 @@
     "data": {
       "event": "plugin_update",
       "plugins": []
-    }
-  },
-  {
-    "receivedAt": "2026-08-24T16:51:06.635Z",
-    "type": "core_update",
-    "data": {
-      "event": "core_update",
-      "version": "7.1"
     }
   }
 ]
