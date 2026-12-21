@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T13:42:59.098Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "easy-code-manager/easy-code-manager.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-21T13:42:55.950Z",
     "type": "plugin_update",
     "data": {
@@ -443,16 +453,6 @@
     "data": {
       "event": "user_login",
       "user": "scott"
-    }
-  },
-  {
-    "receivedAt": "2026-11-05T14:16:07.318Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "google-site-kit/google-site-kit.php"
-      ]
     }
   }
 ]
