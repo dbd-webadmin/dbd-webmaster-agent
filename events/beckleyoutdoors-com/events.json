@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T14:23:00.869Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "google-site-kit/google-site-kit.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-21T14:22:57.287Z",
     "type": "plugin_update",
     "data": {
@@ -449,14 +459,6 @@
   },
   {
     "receivedAt": "2026-07-02T02:17:28.623Z",
-    "type": "login_failed",
-    "data": {
-      "event": "login_failed",
-      "user": "admin"
-    }
-  },
-  {
-    "receivedAt": "2026-07-02T02:17:22.255Z",
     "type": "login_failed",
     "data": {
       "event": "login_failed",
