@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T14:10:40.646Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "wpforms-lite/wpforms.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-21T14:10:35.869Z",
     "type": "plugin_update",
     "data": {
@@ -466,16 +476,6 @@
       "event": "plugin_update",
       "plugins": [
         "google-site-kit/google-site-kit.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-08-28T16:49:14.063Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "seo-by-rank-math/rank-math.php"
       ]
     }
   }
