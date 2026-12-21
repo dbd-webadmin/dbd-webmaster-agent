@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T14:22:13.176Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "superb-blocks/plugin.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-21T14:22:08.156Z",
     "type": "plugin_update",
     "data": {
@@ -478,16 +488,6 @@
       "event": "plugin_update",
       "plugins": [
         "sg-cachepress/sg-cachepress.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-09-04T15:55:10.988Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "google-site-kit/google-site-kit.php"
       ]
     }
   }
