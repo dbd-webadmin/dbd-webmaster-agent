@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T13:51:53.570Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "admin-site-enhancements/admin-site-enhancements.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-11T18:13:56.122Z",
     "type": "plugin_update",
     "data": {
@@ -481,14 +491,6 @@
       "plugins": [
         "admin-site-enhancements/admin-site-enhancements.php"
       ]
-    }
-  },
-  {
-    "receivedAt": "2026-09-22T14:28:13.440Z",
-    "type": "core_update",
-    "data": {
-      "event": "core_update",
-      "version": "7.1.2"
     }
   }
 ]
