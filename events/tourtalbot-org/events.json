@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-21T13:55:18.335Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": [
+        "litespeed-cache/litespeed-cache.php"
+      ]
+    }
+  },
+  {
     "receivedAt": "2026-12-21T13:55:15.278Z",
     "type": "plugin_update",
     "data": {
@@ -481,16 +491,6 @@
       "plugins": {
         "fluentform/fluentform.php": "fluentform/fluentform.php"
       }
-    }
-  },
-  {
-    "receivedAt": "2026-09-28T12:41:56.723Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "relevanssi/relevanssi.php"
-      ]
     }
   }
 ]
