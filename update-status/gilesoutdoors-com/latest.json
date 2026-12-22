@@ -1,48 +1,14 @@
 {
   "slug": "gilesoutdoors-com",
   "url": "https://gilesoutdoors.com/",
-  "checkedAt": "2026-12-21T09:29:47.134Z",
-  "currentWpVersion": "7.1.5",
-  "wordpressUpdate": {
-    "version": "7.2",
-    "update_type": "major",
-    "package_url": "https://downloads.wordpress.org/release/wordpress-7.2.zip"
-  },
+  "checkedAt": "2026-12-22T09:29:11.837Z",
+  "currentWpVersion": "7.2",
+  "wordpressUpdate": null,
   "pluginUpdates": [
     {
-      "name": "admin-site-enhancements",
-      "version": "9.5.1",
-      "update_version": "9.5.3"
-    },
-    {
-      "name": "fluent-smtp",
-      "version": "2.4.5",
-      "update_version": "2.5.0"
-    },
-    {
-      "name": "easy-code-manager",
-      "version": "10.58",
-      "update_version": "10.60"
-    },
-    {
       "name": "hostinger",
-      "version": "3.0.84",
-      "update_version": "3.0.87"
-    },
-    {
-      "name": "litespeed-cache",
-      "version": "7.9.4",
-      "update_version": "7.9.5"
-    },
-    {
-      "name": "seo-by-rank-math",
-      "version": "1.0.283",
-      "update_version": "1.0.285"
-    },
-    {
-      "name": "google-site-kit",
-      "version": "1.193.0",
-      "update_version": "1.194.0"
+      "version": "3.0.87",
+      "update_version": "3.0.88"
     }
   ],
   "phpVersion": null

@@ -1,39 +1,24 @@
 {
   "slug": "destinationbydesign-com",
   "url": "https://destinationbydesign.com",
-  "checkedAt": "2026-12-21T09:29:14.861Z",
+  "checkedAt": "2026-12-22T09:28:48.161Z",
   "currentWpVersion": "7.2",
   "wordpressUpdate": null,
   "pluginUpdates": [
     {
-      "name": "advanced-custom-fields-pro",
-      "version": "6.8.12",
-      "update_version": "6.8.13.1"
-    },
-    {
-      "name": "advanced-query-loop",
-      "version": "5.0.0",
-      "update_version": "6.0.0"
-    },
-    {
-      "name": "easy-code-manager",
-      "version": "10.58",
-      "update_version": "10.60"
-    },
-    {
       "name": "formidable",
-      "version": "7.1.1",
-      "update_version": "7.2"
+      "version": "7.2",
+      "update_version": "7.3"
+    },
+    {
+      "name": "formidable-pro",
+      "version": "7.2",
+      "update_version": "7.3"
     },
     {
       "name": "microsoft-clarity",
-      "version": "0.10.40",
-      "update_version": "0.10.43"
-    },
-    {
-      "name": "seo-by-rank-math",
-      "version": "1.0.284",
-      "update_version": "1.0.285"
+      "version": "0.10.43",
+      "update_version": "0.10.44"
     }
   ],
   "phpVersion": "8.4.29"
