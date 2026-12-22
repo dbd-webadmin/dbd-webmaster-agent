@@ -1,5 +1,13 @@
 [
   {
+    "receivedAt": "2026-12-22T16:04:54.198Z",
+    "type": "user_login",
+    "data": {
+      "event": "user_login",
+      "user": "kscram"
+    }
+  },
+  {
     "receivedAt": "2026-12-21T13:43:06.752Z",
     "type": "plugin_update",
     "data": {
@@ -446,16 +454,6 @@
       "event": "plugin_update",
       "plugins": [
         "seo-by-rank-math/rank-math.php"
-      ]
-    }
-  },
-  {
-    "receivedAt": "2026-11-13T15:43:22.227Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": [
-        "admin-site-enhancements/admin-site-enhancements.php"
       ]
     }
   }
