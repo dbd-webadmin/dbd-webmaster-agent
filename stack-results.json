@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:17:32.880Z",
+  "updatedAt": "2026-12-22T07:15:59.769Z",
   "sites": [
     {
       "url": "https://destinationbydesign.com",
@@ -23,10 +23,10 @@
       "url": "https://onerichmondhwy.com/",
       "name": "One Richmond Hwy",
       "dnsTtl": 1800,
-      "wordpress": false,
+      "wordpress": true,
       "wpVersion": null,
-      "builder": null,
-      "theme": null
+      "builder": "Divi",
+      "theme": "Divi"
     },
     {
       "url": "https://landofrhythm.com/",
@@ -40,7 +40,7 @@
     {
       "url": "https://destinationswva.org/",
       "name": "Destination SWVA",
-      "dnsTtl": 299,
+      "dnsTtl": 300,
       "wordpress": true,
       "wpVersion": null,
       "builder": "Gutenberg",
@@ -141,7 +141,7 @@
       "name": "Who is Haverstraw?",
       "dnsTtl": 300,
       "wordpress": true,
-      "wpVersion": "7.1.5",
+      "wpVersion": "7.2",
       "builder": "Gutenberg",
       "theme": "oxygen-is-not-a-theme"
     },
@@ -193,7 +193,7 @@
     {
       "url": "https://www.rutherfordbound.com/",
       "name": "Rutherford Bound",
-      "dnsTtl": 207,
+      "dnsTtl": 300,
       "wordpress": false,
       "wpVersion": null,
       "builder": null,
@@ -269,7 +269,7 @@
       "wordpress": true,
       "wpVersion": null,
       "builder": "Gutenberg",
-      "theme": "twentytwentyfour"
+      "theme": null
     },
     {
       "url": "https://uniontourismplan.com/",
