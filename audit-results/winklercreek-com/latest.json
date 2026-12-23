@@ -1,14 +1,19 @@
 {
   "url": "https://winklercreek.com/",
   "name": "Winklers Creek Park",
-  "auditedAt": "2026-12-15T08:30:02.843Z",
-  "durationMs": 32144,
-  "pagesChecked": 26,
+  "auditedAt": "2026-12-23T08:24:02.618Z",
+  "durationMs": 29096,
+  "pagesChecked": 27,
   "crawlBlocked": false,
   "brokenLinks": [
     {
       "url": "https://winklercreek.com/xmlrpc.php",
       "status": 405,
+      "ok": false
+    },
+    {
+      "url": "https://winklercreek.com/llms.txt",
+      "status": 404,
       "ok": false
     },
     {
