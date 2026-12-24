@@ -1,9 +1,15 @@
 {
   "slug": "henrico-com",
   "url": "https://henrico.com/",
-  "checkedAt": "2026-12-23T09:28:08.444Z",
+  "checkedAt": "2026-12-24T09:28:25.169Z",
   "currentWpVersion": "7.2",
   "wordpressUpdate": null,
-  "pluginUpdates": [],
+  "pluginUpdates": [
+    {
+      "name": "all-in-one-wp-migration",
+      "version": "7.114",
+      "update_version": "7.115"
+    }
+  ],
   "phpVersion": null
 }
