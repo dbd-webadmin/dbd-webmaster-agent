@@ -1,20 +1,14 @@
 {
   "url": "https://highcountrypathways.org/",
   "name": "High Country Pathways",
-  "auditedAt": "2026-12-17T08:24:07.129Z",
-  "durationMs": 15215,
-  "pagesChecked": 7,
-  "crawlBlocked": false,
-  "brokenLinks": [
-    {
-      "url": "https://highcountrypathways.org/xmlrpc.php",
-      "status": 403,
-      "ok": false
-    }
-  ],
-  "brokenImages": [],
+  "auditedAt": "2026-12-25T08:24:22.693Z",
+  "durationMs": 23503,
+  "pagesChecked": 1,
+  "crawlBlocked": true,
+  "brokenLinks": null,
+  "brokenImages": null,
   "pageSpeed": {
-    "mobile": 92,
-    "desktop": 99
+    "mobile": 91,
+    "desktop": null
   }
 }
