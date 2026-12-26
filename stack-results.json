@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:16:12.125Z",
+  "updatedAt": "2026-12-26T07:15:21.167Z",
   "sites": [
     {
       "url": "https://destinationbydesign.com",
@@ -13,11 +13,11 @@
     {
       "url": "https://jedco.org/",
       "name": "JEDCO",
-      "dnsTtl": 1800,
-      "wordpress": true,
+      "dnsTtl": 1798,
+      "wordpress": false,
       "wpVersion": null,
-      "builder": "Gutenberg",
-      "theme": "jedco25"
+      "builder": null,
+      "theme": null
     },
     {
       "url": "https://onerichmondhwy.com/",
@@ -31,7 +31,7 @@
     {
       "url": "https://landofrhythm.com/",
       "name": "Land of Rhythm",
-      "dnsTtl": 599,
+      "dnsTtl": 600,
       "wordpress": true,
       "wpVersion": null,
       "builder": "Gutenberg",
@@ -76,7 +76,7 @@
     {
       "url": "https://henrico.com/",
       "name": "Henrico EDA",
-      "dnsTtl": 1799,
+      "dnsTtl": 1800,
       "wordpress": true,
       "wpVersion": null,
       "builder": "Gutenberg",
@@ -266,9 +266,9 @@
       "url": "https://highcountrypathways.org/",
       "name": "High Country Pathways",
       "dnsTtl": 300,
-      "wordpress": false,
+      "wordpress": true,
       "wpVersion": null,
-      "builder": null,
+      "builder": "Gutenberg",
       "theme": null
     },
     {
