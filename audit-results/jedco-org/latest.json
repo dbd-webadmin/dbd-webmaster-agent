@@ -1,14 +1,86 @@
 {
   "url": "https://jedco.org/",
   "name": "JEDCO",
-  "auditedAt": "2026-12-18T08:23:42.983Z",
-  "durationMs": 39645,
-  "pagesChecked": 1,
-  "crawlBlocked": true,
-  "brokenLinks": null,
-  "brokenImages": null,
+  "auditedAt": "2026-12-26T08:22:38.534Z",
+  "durationMs": 37704,
+  "pagesChecked": 30,
+  "crawlBlocked": false,
+  "brokenLinks": [
+    {
+      "url": "https://jedco.org/living-in-jp/housing-neighborhoods/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/supply-chain-infrastructure/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/wp-json/wp/v2/pages/17905",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/2024/10/jedco-receives-grant-funding-to-build-greater-new-orleans-food-beverage-incubator-in-churchill-park/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/wp-json/wp/v2/pages/35",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/wp-json/wp/v2/pages/17908",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/wp-json/wp/v2/pages/17909",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/events/$store.calendarEngine.eventUrl",
+      "status": 404,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/utilities/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/fdi/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/wp-json/wp/v2/pages/17918",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/wp-json/wp/v2/pages/6242",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://jedco.org/education/",
+      "status": 500,
+      "ok": false
+    }
+  ],
+  "brokenImages": [
+    {
+      "url": "https://jedco.org/wp-content/uploads/2025/10/brand-bottom.svg",
+      "status": 404,
+      "ok": false
+    }
+  ],
   "pageSpeed": {
-    "mobile": 95,
-    "desktop": 72
+    "mobile": 67,
+    "desktop": 80
   }
 }

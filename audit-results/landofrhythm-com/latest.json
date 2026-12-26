@@ -1,14 +1,321 @@
 {
   "url": "https://landofrhythm.com/",
   "name": "Land of Rhythm",
-  "auditedAt": "2026-12-18T08:24:30.028Z",
-  "durationMs": 23402,
-  "pagesChecked": 1,
-  "crawlBlocked": true,
-  "brokenLinks": null,
-  "brokenImages": null,
+  "auditedAt": "2026-12-26T08:23:24.920Z",
+  "durationMs": 17770,
+  "pagesChecked": 30,
+  "crawlBlocked": false,
+  "brokenLinks": [
+    {
+      "url": "https://landofrhythm.com/xmlrpc.php",
+      "status": 405,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/tours/find-your-rhythm-weekend/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/wp-json/wp/v2/pages/2105",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/event/irish-american-white-house-chef-kathy-buckley/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/event/trivia-tuesday-the-lost-dog/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/event/nye-party-dinner/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/event/nye-celebration-2150/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/event/nye-party/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/event/nye-celebration/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/event/midnight-masquerade-ball/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/event/historical-community-interviews/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/event/foothills-farmers-market/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/wp-json/wp/v2/pages/2179",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/139-clothing-boutique-upscale-consignment/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/all-seasons-acupuncture-wellness/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/angie-brooke-boutique/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/antique-market-of-shelby/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/arnolds-jewelry/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/back-road-pickers/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/bell-farm-supply/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/belvedere-station/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/beyond-the-moon-boutique/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/bobby-bell-pavilion/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/boost-bike-shop/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/wp-json/wp/v2/pages/2142",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/133-west/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/238-cherokee-grill/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/allis-cafe/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/alliens-soul-food/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/alston-bridges-barbecue/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/angelos-pizza/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/asian-bistro-bubble-tea/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/baker-buffalo-creek-vineyard/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/beaver-creek-bar-and-grill/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/big-reds-cafe/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/bistro-214/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/blackwoods-drive-in/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/wp-json/wp/v2/pages/7",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/wp-json/wp/v2/pages/2190",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/broad-river-campground/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/destarte-gardens/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/fairfield-inn-suites-by-marriott/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/kings-mountain-rv-resort/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/morgan-and-wells-bed-breakfast/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/moss-lake-campground/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/opal-west-house/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/price-family-farmstead-estate/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/rustic-ridge-rooftop-skoolie/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/south-mountain-family-camp/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/the-hunt-house-bed-breakfast/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/place/the-inn-of-the-patriots/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/wp-json/wp/v2/pages/19",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/wp-json/wp/v2/pages/2064",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/wp-json/wp/v2/pages/1570",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/media-item/ron-philbeck-pottery/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/media-item/broad-river-campground-2/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/media-drive/videos/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/media-drive/brochures/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/media-item/shopping/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://landofrhythm.com/media-item/locally-crafted/",
+      "status": 500,
+      "ok": false
+    }
+  ],
+  "brokenImages": [
+    {
+      "url": "https://localist-images.azureedge.net/photos/54841961215530/card/edc3f256544f7cd96cefe3a739dad7f623e81a90.jpg",
+      "status": 0,
+      "ok": false
+    }
+  ],
   "pageSpeed": {
     "mobile": 100,
-    "desktop": 100
+    "desktop": 98
   }
 }
