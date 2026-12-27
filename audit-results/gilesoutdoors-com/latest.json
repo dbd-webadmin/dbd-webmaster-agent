@@ -1,11 +1,16 @@
 {
   "url": "https://gilesoutdoors.com/",
   "name": "Giles Outdoors",
-  "auditedAt": "2026-12-19T08:23:20.722Z",
-  "durationMs": 42642,
+  "auditedAt": "2026-12-27T08:24:06.206Z",
+  "durationMs": 34895,
   "pagesChecked": 18,
   "crawlBlocked": false,
   "brokenLinks": [
+    {
+      "url": "https://gilesoutdoors.com/xmlrpc.php",
+      "status": 405,
+      "ok": false
+    },
     {
       "url": "https://gilesoutdoors.com/cdn-cgi/l/email-protection",
       "status": 404,
@@ -15,6 +20,6 @@
   "brokenImages": [],
   "pageSpeed": {
     "mobile": 82,
-    "desktop": 72
+    "desktop": 96
   }
 }
