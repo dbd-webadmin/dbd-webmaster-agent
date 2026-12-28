@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2026-12-28T06:02:29.610Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": {
+        "popup-maker/popup-maker.php": "popup-maker/popup-maker.php"
+      }
+    }
+  },
+  {
     "receivedAt": "2026-12-21T13:42:26.389Z",
     "type": "plugin_update",
     "data": {
@@ -479,14 +489,6 @@
       "plugins": {
         "seo-by-rank-math/rank-math.php": "seo-by-rank-math/rank-math.php"
       }
-    }
-  },
-  {
-    "receivedAt": "2026-08-24T16:22:59.534Z",
-    "type": "core_update",
-    "data": {
-      "event": "core_update",
-      "version": "7.1"
     }
   }
 ]
