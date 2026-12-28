@@ -1,35 +1,14 @@
 {
   "url": "https://henrico.com/",
   "name": "Henrico EDA",
-  "auditedAt": "2026-12-20T08:21:59.115Z",
-  "durationMs": 36048,
+  "auditedAt": "2026-12-28T08:26:57.389Z",
+  "durationMs": 39038,
   "pagesChecked": 30,
   "crawlBlocked": false,
-  "brokenLinks": [
-    {
-      "url": "https://henrico.com/properties/search/",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://henrico.com/locate-here/",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://henrico.com/press-release/dominion-packaging-inc-expands-henrico-footprint-with-25m-investment/",
-      "status": 500,
-      "ok": false
-    },
-    {
-      "url": "https://henrico.com/event/pop-up-mentoring-program-pump-14/",
-      "status": 500,
-      "ok": false
-    }
-  ],
+  "brokenLinks": [],
   "brokenImages": [],
   "pageSpeed": {
-    "mobile": 66,
-    "desktop": 82
+    "mobile": 99,
+    "desktop": null
   }
 }
