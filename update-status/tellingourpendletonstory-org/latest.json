@@ -1,7 +1,7 @@
 {
   "slug": "tellingourpendletonstory-org",
   "url": "https://tellingourpendletonstory.org/",
-  "checkedAt": "2026-12-28T09:31:33.570Z",
+  "checkedAt": "2026-12-29T09:27:54.188Z",
   "currentWpVersion": "7.2",
   "wordpressUpdate": null,
   "pluginUpdates": [
@@ -19,6 +19,11 @@
       "name": "hostinger",
       "version": "3.0.87",
       "update_version": "3.0.88"
+    },
+    {
+      "name": "litespeed-cache",
+      "version": "7.9.5",
+      "update_version": "7.9.6"
     }
   ],
   "phpVersion": null
