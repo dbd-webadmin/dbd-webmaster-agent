@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:19:47.551Z",
+  "updatedAt": "2026-12-30T15:31:25.466Z",
   "sites": [
     {
       "name": "Destination by Design",
@@ -9,10 +9,10 @@
       "sshAccess": true,
       "clientEmail": "accounts@dbdplanning.com",
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:10.076Z",
+      "checkedAt": "2026-12-30T15:31:13.953Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 141,
+      "responseTime": 136,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -36,12 +36,23 @@
       "sshAccess": true,
       "clientEmail": "kscram@jedco.org",
       "notes": null,
-      "checkedAt": "2026-12-30T15:19:47.540Z",
-      "up": false,
-      "responseTime": 10000,
-      "error": "Timeout",
+      "checkedAt": "2026-12-30T15:31:14.376Z",
+      "up": true,
+      "statusCode": 200,
+      "responseTime": 536,
+      "headers": {
+        "hsts": false,
+        "xFrameOptions": false,
+        "xContentType": false,
+        "csp": true,
+        "cacheControl": null,
+        "expires": null,
+        "server": "LiteSpeed"
+      },
       "ssl": {
-        "valid": false
+        "valid": true,
+        "expiry": "2027-02-05T16:37:12.000Z",
+        "daysLeft": 37
       }
     },
     {
@@ -52,12 +63,15 @@
       "sshAccess": true,
       "clientEmail": "evan.kaufman@sfdc.org",
       "notes": null,
-      "checkedAt": "2026-12-30T15:19:47.551Z",
-      "up": false,
-      "responseTime": 10000,
-      "error": "Timeout",
+      "checkedAt": "2026-12-30T15:31:25.466Z",
+      "up": true,
+      "responseTime": 67,
+      "error": "read ECONNRESET",
+      "sshVerified": true,
       "ssl": {
-        "valid": false
+        "valid": true,
+        "expiry": "2027-03-06T15:12:13.000Z",
+        "daysLeft": 65
       }
     },
     {
@@ -68,12 +82,23 @@
       "sshAccess": true,
       "clientEmail": "Bailey.Jackson@clevelandcountync.gov",
       "notes": null,
-      "checkedAt": "2026-12-30T15:19:47.549Z",
-      "up": false,
-      "responseTime": 10000,
-      "error": "Timeout",
+      "checkedAt": "2026-12-30T15:31:14.352Z",
+      "up": true,
+      "statusCode": 200,
+      "responseTime": 509,
+      "headers": {
+        "hsts": false,
+        "xFrameOptions": false,
+        "xContentType": false,
+        "csp": true,
+        "cacheControl": null,
+        "expires": null,
+        "server": "LiteSpeed"
+      },
       "ssl": {
-        "valid": false
+        "valid": true,
+        "expiry": "2027-03-05T16:48:44.000Z",
+        "daysLeft": 65
       }
     },
     {
@@ -84,10 +109,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:10.762Z",
+      "checkedAt": "2026-12-30T15:31:14.222Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 800,
+      "responseTime": 379,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -111,12 +136,23 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:19:47.549Z",
-      "up": false,
-      "responseTime": 10000,
-      "error": "Timeout",
+      "checkedAt": "2026-12-30T15:31:15.427Z",
+      "up": true,
+      "statusCode": 200,
+      "responseTime": 1583,
+      "headers": {
+        "hsts": false,
+        "xFrameOptions": false,
+        "xContentType": true,
+        "csp": true,
+        "cacheControl": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+        "expires": "Wed, 17 Aug 2005 00:00:00 GMT",
+        "server": "LiteSpeed"
+      },
       "ssl": {
-        "valid": false
+        "valid": true,
+        "expiry": "2027-02-20T13:05:37.000Z",
+        "daysLeft": 51
       }
     },
     {
@@ -127,10 +163,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:10.765Z",
+      "checkedAt": "2026-12-30T15:31:14.293Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 801,
+      "responseTime": 448,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -154,10 +190,10 @@
       "sshAccess": true,
       "clientEmail": "jparker@gilescountychamber.com",
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:10.831Z",
+      "checkedAt": "2026-12-30T15:31:14.328Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 866,
+      "responseTime": 483,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -181,12 +217,23 @@
       "sshAccess": true,
       "clientEmail": "wendy@henrico.com",
       "notes": null,
-      "checkedAt": "2026-12-30T15:19:47.536Z",
-      "up": false,
-      "responseTime": 10000,
-      "error": "Timeout",
+      "checkedAt": "2026-12-30T15:31:14.697Z",
+      "up": true,
+      "statusCode": 200,
+      "responseTime": 851,
+      "headers": {
+        "hsts": false,
+        "xFrameOptions": false,
+        "xContentType": false,
+        "csp": true,
+        "cacheControl": null,
+        "expires": null,
+        "server": "LiteSpeed"
+      },
       "ssl": {
-        "valid": false
+        "valid": true,
+        "expiry": "2027-02-03T22:11:32.000Z",
+        "daysLeft": 35
       }
     },
     {
@@ -197,10 +244,10 @@
       "sshAccess": true,
       "clientEmail": "marla@highdesertpartnership.org",
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.342Z",
+      "checkedAt": "2026-12-30T15:31:14.477Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1376,
+      "responseTime": 629,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -224,10 +271,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:10.647Z",
+      "checkedAt": "2026-12-30T15:31:14.407Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 680,
+      "responseTime": 560,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -251,12 +298,23 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:19:47.536Z",
-      "up": false,
-      "responseTime": 10000,
-      "error": "Timeout",
+      "checkedAt": "2026-12-30T15:31:14.459Z",
+      "up": true,
+      "statusCode": 200,
+      "responseTime": 610,
+      "headers": {
+        "hsts": false,
+        "xFrameOptions": false,
+        "xContentType": false,
+        "csp": true,
+        "cacheControl": null,
+        "expires": null,
+        "server": "LiteSpeed"
+      },
       "ssl": {
-        "valid": false
+        "valid": true,
+        "expiry": "2027-03-23T11:09:36.000Z",
+        "daysLeft": 82
       }
     },
     {
@@ -267,10 +325,10 @@
       "sshAccess": true,
       "clientEmail": "TDA@mitchellcountync.gov",
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.278Z",
+      "checkedAt": "2026-12-30T15:31:14.590Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1310,
+      "responseTime": 742,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -294,10 +352,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.235Z",
+      "checkedAt": "2026-12-30T15:31:14.632Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1265,
+      "responseTime": 783,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -321,10 +379,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.247Z",
+      "checkedAt": "2026-12-30T15:31:14.652Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1277,
+      "responseTime": 802,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -348,10 +406,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.059Z",
+      "checkedAt": "2026-12-30T15:31:14.661Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1088,
+      "responseTime": 810,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -375,10 +433,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.153Z",
+      "checkedAt": "2026-12-30T15:31:14.710Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1182,
+      "responseTime": 858,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -402,10 +460,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.396Z",
+      "checkedAt": "2026-12-30T15:31:14.812Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1425,
+      "responseTime": 961,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -429,16 +487,16 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:20.247Z",
+      "checkedAt": "2026-12-30T15:31:15.690Z",
       "up": true,
-      "statusCode": 403,
-      "responseTime": 10275,
+      "statusCode": 200,
+      "responseTime": 1838,
       "headers": {
         "hsts": false,
-        "xFrameOptions": true,
+        "xFrameOptions": false,
         "xContentType": false,
-        "csp": false,
-        "cacheControl": "no-cache,no-store,private",
+        "csp": true,
+        "cacheControl": null,
         "expires": null,
         "server": "cloudflare"
       },
@@ -456,16 +514,16 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.378Z",
+      "checkedAt": "2026-12-30T15:31:15.757Z",
       "up": true,
-      "statusCode": 403,
-      "responseTime": 1406,
+      "statusCode": 200,
+      "responseTime": 1905,
       "headers": {
         "hsts": false,
-        "xFrameOptions": true,
+        "xFrameOptions": false,
         "xContentType": false,
-        "csp": false,
-        "cacheControl": "no-cache,no-store,private",
+        "csp": true,
+        "cacheControl": null,
         "expires": null,
         "server": "cloudflare"
       },
@@ -483,17 +541,17 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:30.345Z",
+      "checkedAt": "2026-12-30T15:31:15.891Z",
       "up": true,
-      "statusCode": 403,
-      "responseTime": 5159,
+      "statusCode": 200,
+      "responseTime": 2038,
       "headers": {
         "hsts": false,
-        "xFrameOptions": true,
+        "xFrameOptions": false,
         "xContentType": false,
-        "csp": false,
-        "cacheControl": "no-cache,no-store,private",
-        "expires": null,
+        "csp": true,
+        "cacheControl": "public, max-age=7200",
+        "expires": "Wed, 30 Dec 2026 17:31:15 GMT",
         "server": "cloudflare"
       },
       "ssl": {
@@ -510,10 +568,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.391Z",
+      "checkedAt": "2026-12-30T15:31:14.969Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1418,
+      "responseTime": 1116,
       "headers": {
         "hsts": true,
         "xFrameOptions": true,
@@ -537,10 +595,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.645Z",
+      "checkedAt": "2026-12-30T15:31:15.092Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1671,
+      "responseTime": 1239,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -564,10 +622,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.659Z",
+      "checkedAt": "2026-12-30T15:31:15.120Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1684,
+      "responseTime": 1266,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -591,10 +649,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:11.756Z",
+      "checkedAt": "2026-12-30T15:31:15.167Z",
       "up": true,
       "statusCode": 200,
-      "responseTime": 1782,
+      "responseTime": 1313,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
@@ -618,16 +676,16 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:30.551Z",
+      "checkedAt": "2026-12-30T15:31:16.233Z",
       "up": true,
-      "statusCode": 403,
-      "responseTime": 5152,
+      "statusCode": 200,
+      "responseTime": 2379,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
         "xContentType": false,
         "csp": true,
-        "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
+        "cacheControl": null,
         "expires": null,
         "server": "cloudflare"
       },
@@ -645,16 +703,16 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:30.551Z",
+      "checkedAt": "2026-12-30T15:31:17.052Z",
       "up": true,
-      "statusCode": 403,
-      "responseTime": 5110,
+      "statusCode": 200,
+      "responseTime": 3197,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
         "xContentType": false,
         "csp": true,
-        "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
+        "cacheControl": null,
         "expires": null,
         "server": "cloudflare"
       },
@@ -672,23 +730,23 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:30.663Z",
+      "checkedAt": "2026-12-30T15:31:15.488Z",
       "up": true,
-      "statusCode": 403,
-      "responseTime": 5178,
+      "statusCode": 200,
+      "responseTime": 1633,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
         "xContentType": false,
         "csp": true,
-        "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
+        "cacheControl": null,
         "expires": null,
         "server": "cloudflare"
       },
       "ssl": {
         "valid": true,
         "expiry": "2027-02-11T15:24:30.000Z",
-        "daysLeft": 43
+        "daysLeft": 42
       }
     },
     {
@@ -699,16 +757,16 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:30.642Z",
+      "checkedAt": "2026-12-30T15:31:15.601Z",
       "up": true,
-      "statusCode": 403,
-      "responseTime": 5122,
+      "statusCode": 200,
+      "responseTime": 1745,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
         "xContentType": false,
         "csp": true,
-        "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
+        "cacheControl": null,
         "expires": null,
         "server": "cloudflare"
       },
@@ -726,12 +784,23 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:19:47.548Z",
-      "up": false,
-      "responseTime": 10000,
-      "error": "Timeout",
+      "checkedAt": "2026-12-30T15:31:16.291Z",
+      "up": true,
+      "statusCode": 200,
+      "responseTime": 2435,
+      "headers": {
+        "hsts": false,
+        "xFrameOptions": false,
+        "xContentType": true,
+        "csp": true,
+        "cacheControl": null,
+        "expires": null,
+        "server": "LiteSpeed"
+      },
       "ssl": {
-        "valid": false
+        "valid": true,
+        "expiry": "2027-03-24T02:34:54.000Z",
+        "daysLeft": 83
       }
     },
     {
@@ -742,16 +811,16 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:30.765Z",
+      "checkedAt": "2026-12-30T15:31:16.383Z",
       "up": true,
-      "statusCode": 403,
-      "responseTime": 5148,
+      "statusCode": 200,
+      "responseTime": 2527,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
         "xContentType": false,
         "csp": true,
-        "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
+        "cacheControl": null,
         "expires": null,
         "server": "cloudflare"
       },
@@ -769,10 +838,10 @@
       "sshAccess": true,
       "clientEmail": null,
       "notes": null,
-      "checkedAt": "2026-12-30T15:17:39.867Z",
+      "checkedAt": "2026-12-30T15:31:19.662Z",
       "up": true,
       "statusCode": 403,
-      "responseTime": 116,
+      "responseTime": 89,
       "headers": {
         "hsts": false,
         "xFrameOptions": false,
