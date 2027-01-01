@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2027-01-01T06:04:30.386Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": {
+        "litespeed-cache/litespeed-cache.php": "litespeed-cache/litespeed-cache.php"
+      }
+    }
+  },
+  {
     "receivedAt": "2026-12-28T06:02:29.610Z",
     "type": "plugin_update",
     "data": {
@@ -479,16 +489,6 @@
     "data": {
       "event": "plugin_update",
       "plugins": []
-    }
-  },
-  {
-    "receivedAt": "2026-08-28T05:41:54.556Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": {
-        "seo-by-rank-math/rank-math.php": "seo-by-rank-math/rank-math.php"
-      }
     }
   }
 ]
