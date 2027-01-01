@@ -1,5 +1,15 @@
 [
   {
+    "receivedAt": "2027-01-01T06:03:50.092Z",
+    "type": "plugin_update",
+    "data": {
+      "event": "plugin_update",
+      "plugins": {
+        "litespeed-cache/litespeed-cache.php": "litespeed-cache/litespeed-cache.php"
+      }
+    }
+  },
+  {
     "receivedAt": "2026-12-28T06:01:52.880Z",
     "type": "plugin_update",
     "data": {
@@ -478,16 +488,6 @@
       "event": "plugin_update",
       "plugins": {
         "fluent-smtp/fluent-smtp.php": "fluent-smtp/fluent-smtp.php"
-      }
-    }
-  },
-  {
-    "receivedAt": "2026-08-06T19:07:24.031Z",
-    "type": "plugin_update",
-    "data": {
-      "event": "plugin_update",
-      "plugins": {
-        "popup-maker/popup-maker.php": "popup-maker/popup-maker.php"
       }
     }
   }
