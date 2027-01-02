@@ -1,11 +1,27 @@
 {
   "url": "https://tourtalbot.org/",
   "name": "Talbot County",
-  "auditedAt": "2026-12-28T08:30:15.382Z",
-  "durationMs": 101772,
+  "auditedAt": "2027-01-02T08:25:19.362Z",
+  "durationMs": 100940,
   "pagesChecked": 30,
   "crawlBlocked": false,
-  "brokenLinks": [],
+  "brokenLinks": [
+    {
+      "url": "https://tourtalbot.org/state.currentTownUrl",
+      "status": 404,
+      "ok": false
+    },
+    {
+      "url": "https://tourtalbot.org/listing-guide/p/st-michaels-winery-66eb07483625521b93ba9ed6/",
+      "status": 404,
+      "ok": false
+    },
+    {
+      "url": "https://tourtalbot.org/smooth-sailing/",
+      "status": 500,
+      "ok": false
+    }
+  ],
   "brokenImages": [],
   "pageSpeed": {
     "mobile": null,

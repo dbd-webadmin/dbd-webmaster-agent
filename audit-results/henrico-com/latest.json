@@ -1,14 +1,25 @@
 {
   "url": "https://henrico.com/",
   "name": "Henrico EDA",
-  "auditedAt": "2026-12-28T08:26:57.389Z",
-  "durationMs": 39038,
+  "auditedAt": "2027-01-02T08:22:03.478Z",
+  "durationMs": 34966,
   "pagesChecked": 30,
   "crawlBlocked": false,
-  "brokenLinks": [],
+  "brokenLinks": [
+    {
+      "url": "https://henrico.com/launch-here/",
+      "status": 500,
+      "ok": false
+    },
+    {
+      "url": "https://henrico.com/innsbrook-community/",
+      "status": 500,
+      "ok": false
+    }
+  ],
   "brokenImages": [],
   "pageSpeed": {
-    "mobile": 99,
-    "desktop": null
+    "mobile": 100,
+    "desktop": 100
   }
 }
